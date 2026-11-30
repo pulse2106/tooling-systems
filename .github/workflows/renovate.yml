@@ -46,4 +46,4 @@ jobs:
           RENOVATE_REPOSITORIES: ${{ github.repository }}
           # When triggered manually, with ignore_schedule = true, null out the schedule
           # so that PRs open immediately. On cron runs this is {} (no-op)
-          RENOVATE_FORCE: ${{ github.event.inputs.ignore_schedule == 'true' && '("schedule":null)' || '{}' }}
+          RENOVATE_FORCE: ${{ github.event.inputs.ignore_schedule == 'true' && '{ "schedule":null }' || '{}' }}

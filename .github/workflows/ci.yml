@@ -63,7 +63,7 @@ jobs:
         with:
           name: coverage-report
           path: coverage/
-          retention-day: 7
+          retention-days: 7
 
   deploy:
     name: Deploy
